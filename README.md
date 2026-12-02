@@ -27,13 +27,11 @@
 ### Va=40 mm/s     ω3=0.19rad/s
 ### Vba=18.79 mm/s
 ### Vb=-29.2 mm/s
-
 ## Output
 <img width="903" height="671" alt="Screenshot 2026-12-02 155859" src="https://github.com/user-attachments/assets/75265a16-5485-4192-bc38-5193dba9a7b5" />
 <img width="977" height="372" alt="Screenshot 2026-12-02 155914" src="https://github.com/user-attachments/assets/9052f999-4c39-4614-b076-39f9c45e76d3" />
 
 ### Name: M.Reshma
 ### Register Number: 26018352
-
 ## RESULT:
 ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
