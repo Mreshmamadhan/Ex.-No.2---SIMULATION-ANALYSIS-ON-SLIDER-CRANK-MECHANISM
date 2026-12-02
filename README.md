@@ -17,6 +17,11 @@
 ###   ●	Geometry instruments.
 
 ## PROCEDURE:
+### 1.Open the virtual Lab website and select the Velocity and Acceleration analysis of Slider crank mechanism.
+### 2.Click on the variables option and enter the required link lengths and input angles.
+### 3.click the play button to stimulate the Velocity and Acceleration analysis of Slide crank mechanism and observe the mechanism movement diagram.
+### 4.Click the pause button to observe the position,velocity and acceleration diagrams.
+### 5.Record the position,velocity and acceleration values displayed in the stimulation.
 ### Vxy=Velocity of x with respect to y
 ### Vx=Velocity of x with respect to ground
 ### Va=40 mm/s     ω3=0.19rad/s
